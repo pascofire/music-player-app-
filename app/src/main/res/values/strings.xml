@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Music Player</string>
+    <string name="artist">artist</string>
+    <string name="play">Play</string>
+    <string name="pause">Pause</string>
+    <string name="forward">Forward</string>
+    <string name="backward">Backward</string>
+    <string name="song_title">Song</string>
+    <string name="replay">replay</string>
+    <string name="back">back</string>
+</resources>
